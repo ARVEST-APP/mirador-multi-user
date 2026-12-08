@@ -733,8 +733,10 @@ export const MMUModalEdit = <
               <ModalConfirmDelete
                 deleteItem={deleteItem}
                 itemId={item.id}
+                // Escaped: the modal shows this sentence as HTML.
                 content={t("deleteConfirmation", {
                   itemName: itemLabel,
+                  interpolation: { escapeValue: true },
                 })}
                 buttonLabel={t("deleteDefinitely")}
               />

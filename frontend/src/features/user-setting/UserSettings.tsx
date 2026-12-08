@@ -98,8 +98,10 @@ export const UserSettings = ({ user }: IUserSettingsProps) => {
         <ModalConfirmDelete
           deleteItem={handleDeleteAccount}
           itemId={user.id}
+          // Escaped: the modal shows this sentence as HTML.
           content={t("deleteConfirmation", {
             itemName: t("yourAccount"),
+            interpolation: { escapeValue: true },
           })}
           buttonLabel={t("deleteDefinitely")}
         />
