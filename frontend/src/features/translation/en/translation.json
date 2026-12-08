@@ -98,6 +98,7 @@
   "manifest": "Manifest",
   "manifestCreated": "Manifest created",
   "manifestCreationFailed": "Manifest creation failed",
+  "manifestMustBeJson": "The manifest must be a JSON file.",
   "manifestLinked": "Manifest linked",
   "manifestLinkingFailed": "Manifest linking failed",
   "manifestThumbnail": "Manifest thumbnail",
