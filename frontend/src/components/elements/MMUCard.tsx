@@ -345,8 +345,10 @@ const MMUCard = <
           deleteItem={handleRemoveFromList!}
           itemId={item.id}
           share={item.share}
+          // Escaped: the modal shows this sentence as HTML.
           content={t("confirm_remove_item_from_list", {
             itemName: item.title ? item.title : "item",
+            interpolation: { escapeValue: true },
           })}
           buttonLabel={t("deleteDefinitely")}
         />
