@@ -135,10 +135,15 @@ export const AllManifests = ({
             }),
           );
         } else {
-          await uploadManifest({
-            idCreator: user.id,
-            file: event.target.files[0],
-          });
+          try {
+            await uploadManifest({
+              idCreator: user.id,
+              file: event.target.files[0],
+            });
+          } catch {
+            // uploadManifest has shown the message.
+            return;
+          }
           fetchManifestForUser();
           setCreateManifestIsOpen(false);
         }
