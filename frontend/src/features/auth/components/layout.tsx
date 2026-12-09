@@ -16,6 +16,7 @@ export const Layout = ({ children, title, rightButton }: LayoutProps) => {
     <Grid
       container
       direction="column"
+      wrap="nowrap"
       justifyContent="space-around"
       alignItems="center"
       min-height="100vh"
